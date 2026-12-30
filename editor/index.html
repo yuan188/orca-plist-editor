@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="./style.css">
+  <title>Plist Editor</title>
+</head>
+<body>
+  <header class="toolbar" aria-label="编辑操作">
+    <button id="undo" type="button" disabled>撤销</button>
+    <button id="redo" type="button" disabled>重做</button>
+    <span id="format" class="format"></span>
+  </header>
+  <main>
+    <p id="document-status" class="notice" role="status">正在读取 plist…</p>
+    <table id="tree" aria-label="Property List" hidden>
+      <colgroup><col class="key-column"><col class="type-column"><col></colgroup>
+      <thead lang="en"><tr><th scope="col">Key</th><th scope="col">Type</th><th scope="col">Value</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </main>
+  <p id="edit-status" class="status" role="status"></p>
+  <section id="stale-draft" hidden>
+    <label>文件已更新。可以复制未提交的内容。<textarea rows="2" readonly></textarea></label>
+    <button type="button">关闭草稿</button>
+  </section>
+  <dialog id="editor" aria-labelledby="editor-title">
+    <form>
+      <h1 id="editor-title"></h1>
+      <fieldset id="fields"></fieldset>
+      <p class="draft-hint">先点「应用」再切换标签页；未应用的输入不会保留。</p>
+      <p id="form-error" class="status" role="alert"></p>
+      <div class="dialog-actions">
+        <button id="cancel" type="button">取消</button>
+        <button class="primary" type="submit">应用</button>
+      </div>
+    </form>
+  </dialog>
+  <script type="module" src="./main.ts"></script>
+</body>
+</html>

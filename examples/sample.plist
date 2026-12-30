@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- This comment stays in place when other entries change. -->
+	<key>AppName</key>
+	<string>Sample App</string>
+	<key>Enabled</key>
+	<true/>
+	<key>RetryCount</key>
+	<integer>3</integer>
+	<key>Scale</key>
+	<real>1.25</real>
+	<key>ReleaseDate</key>
+	<date>2026-01-01T00:00:00Z</date>
+	<key>Payload</key>
+	<data>AAEC</data>
+	<key>Languages</key>
+	<array>
+		<string>en</string>
+		<string>zh-Hans</string>
+	</array>
+	<key>Options</key>
+	<dict>
+		<key>Theme</key>
+		<string>System</string>
+	</dict>
+</dict>
+</plist>

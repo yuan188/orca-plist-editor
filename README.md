@@ -16,7 +16,6 @@ orca plugin dev load .
 
 ```sh
 orca plugin open local.plist-editor --editor examples/sample.plist
-orca plugin open local.plist-editor --editor examples/sample.binary.plist
 ```
 
 双击字典键或标量值，在对应单元格内编辑。选中行后按 Enter 进入编辑，再按 Enter 或点 ✓ 确认。单击值单元格后按 Enter 会编辑值；未指定单元格时优先编辑字典键。按 Esc、点 × 或切换到其他单元格取消。编辑多行内容时，按 Shift+Enter 换行。方向键 ↑ / ↓ 在当前列切换行；Ctrl+F / B / P / N 分别等同于右 / 左 / 上 / 下。← / → 折叠或展开选中的字典和数组；在普通字典条目上，← 选中键，→ 选中值，再按 Enter 编辑。按 F2 编辑选中的键；原地编辑中按 Tab 可取消当前输入并切换到值。选中行的键右侧显示加、减按钮。容器行的加号添加子项，标量行的加号在下方插入同级项。按 ⌘S 保存到磁盘，只保存已确认的修改。

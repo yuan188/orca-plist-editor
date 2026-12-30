@@ -2,7 +2,7 @@
   "manifestVersion": 2,
   "id": "plist-editor",
   "name": "Plist Editor",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Browse and edit XML and binary property lists in a tree.",
   "license": "MIT",
   "engines": {
